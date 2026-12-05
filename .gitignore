@@ -1,0 +1,11 @@
+# Local motion-capture inputs, frame catalogs, and generated data
+*.c3d
+*.cmz
+*.cmx
+*.txt
+*.tsv
+*.xlsx
+*.zip
+*.exe
+**/references/s04-verified-frames.json
+**/node_modules/
